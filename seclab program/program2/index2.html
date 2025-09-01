@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>guess the number</title>
+</head>
+<body>
+    <input type="number" id="userNumber">
+    <button onclick="main()">guess me</button>
+    <p id="show1"></p>
+    <p id="show2"></p>
+    
+<script>
+    
+let randomNumber = Math.floor(Math.random()*100)
+let count = 0;
+
+function main(){
+    let user = parseInt(document.getElementById("userNumber").value);
+    count ++
+
+    if(randomNumber<user){
+        document.getElementById("show1").innerText =" to low"
+    }
+    else if(randomNumber>user){
+        document.getElementById("show1").innerText =" to high"
+    }
+    else{
+        document.getElementById("show1").innerText =" your correct"
+        document.getElementById("show2").innerText ="number of attemps"+ +count
+    }
+}
+
+</script>
+</body>
+</html>
